@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Shetu 🤭</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box}
+:root{--gold:#f7c95c;--pink:#ff4fa3;--dark:#08070c}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at top,#211326 0%,#08070c 58%);color:#fff;font-family:Poppins,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#f8d875 1px,transparent 1px),radial-gradient(#ff69b4 1px,transparent 1px);background-size:48px 48px,73px 73px;background-position:0 0,19px 25px;opacity:.25;animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.55}}
+.screen{display:none;min-height:100vh;padding:28px 16px;position:relative;z-index:1;align-items:center;justify-content:center;flex-direction:column;text-align:center}
+.screen.active{display:flex}
+h1{font-family:'Great Vibes',cursive;font-size:clamp(3.4rem,12vw,6.6rem);line-height:1;margin:8px 0;color:var(--gold);text-shadow:0 0 12px #ffcb4b,0 0 32px #b87914}
+h2{font-size:clamp(1.2rem,5vw,2rem);margin:12px 0;color:#ffe6a3}
+p{line-height:1.8}
+.btn{border:1px solid var(--gold);background:linear-gradient(135deg,#201307,#08070c);color:#ffe8a0;border-radius:30px;padding:12px 24px;font:600 1rem Poppins;box-shadow:0 0 16px #e6a82e66;cursor:pointer;margin:8px;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 24px #f7c95caa}
+.btn.pink{border-color:#ff5fb0;color:white;background:linear-gradient(135deg,#ff1685,#8d1456);box-shadow:0 0 18px #ff2e9c99}
+.modal{width:min(92vw,480px);border:2px solid #ff5fb0;border-radius:22px;padding:28px 22px;background:linear-gradient(145deg,#190b1a,#08070c);box-shadow:0 0 18px #ff40a9, inset 0 0 20px #ff40a922;animation:pop .45s cubic-bezier(.2,1.5,.5,1)}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+.glow{color:#ff8bc7;text-shadow:0 0 12px #ff42a8}
+.small{font-size:.9rem;color:#e9d9ed}
+.balloon-wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;max-width:550px;margin:25px auto}
+.balloon{width:clamp(95px,21vw,125px);height:clamp(125px,28vw,160px);border-radius:50% 50% 46% 46%;position:relative;border:1px solid #ffffff55;cursor:pointer;display:flex;align-items:center;justify-content:center;color:#140b15;font-weight:700;text-align:center;font-size:.92rem;padding:10px;box-shadow:inset -12px -12px 20px #0003,inset 8px 8px 20px #ffffff55,0 0 20px #ff65ad55;transition:transform .25s}
+.balloon:after{content:"";position:absolute;bottom:-11px;left:calc(50% - 6px);border-left:6px solid transparent;border-right:6px solid transparent;border-top:12px solid currentColor}
+.balloon:before{content:"";position:absolute;bottom:-45px;left:50%;height:38px;border-left:1px solid #d9c6d5}
+.balloon:nth-child(1){background:linear-gradient(135deg,#ffdf76,#d68a14);color:#261300}
+.balloon:nth-child(2){background:linear-gradient(135deg,#ff9bd0,#e72b8d);color:#31051c}
+.balloon:nth-child(3){background:linear-gradient(135deg,#ffe5a1,#c58b20);color:#271800}
+.balloon:nth-child(4){background:linear-gradient(135deg,#ff85c7,#a91b70);color:#30051c}
+.balloon:hover{transform:translateY(-8px) rotate(3deg)}
+.balloon.popped{animation:burst .35s forwards;pointer-events:none}
+@keyframes burst{to{transform:scale(1.7);opacity:0}}
+.note{display:none;margin:12px auto;padding:16px;border:1px solid var(--gold);border-radius:15px;background:#160f16;max-width:440px;color:#ffe9a9;box-shadow:0 0 15px #f7c95c44;animation:pop .3s}
+.note.show{display:block}
+#cakeStage{min-height:100vh}
+.cake-area{position:relative;width:280px;height:250px;margin:15px auto 0;cursor:pointer;filter:drop-shadow(0 0 18px #f7c95c55)}
+.cake{position:absolute;bottom:20px;left:30px;width:220px;height:130px;border-radius:12px 12px 22px 22px;background:linear-gradient(#6d2b20 0 22%,#f6d5a2 22% 34%,#4c1c19 34% 57%,#f6d5a2 57% 69%,#6d2b20 69%);border:3px solid #f7c95c;overflow:hidden}
+.icing{position:absolute;top:0;left:0;width:100%;height:30px;background:#241018;border-bottom:4px solid #f7c95c;border-radius:8px 8px 18px 18px}
+.icing:after{content:"";position:absolute;left:15px;right:15px;top:20px;height:25px;background:radial-gradient(circle at 10px 0,#241018 12px,transparent 13px);background-size:35px 30px}
+.candle{position:absolute;bottom:150px;left:135px;width:12px;height:50px;background:repeating-linear-gradient(45deg,#fff 0 5px,#ff4fa3 5px 10px);border-radius:3px}
+.flame{position:absolute;top:-23px;left:-2px;width:16px;height:23px;background:radial-gradient(ellipse at 50% 70%,#fff9a5 0 20%,#ffb52e 40%,#ff5b00 75%);border-radius:50% 50% 50% 0;transform:rotate(-45deg);animation:flicker .6s infinite alternate;box-shadow:0 0 18px #ffb52e}
+@keyframes flicker{to{transform:rotate(-40deg) scale(.85)}}
+.cake-decoration{position:absolute;bottom:80px;left:0;right:0;font-size:1.35rem;z-index:2}
+.cake-cut .cake{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.slice{display:none;position:absolute;bottom:18px;right:-2px;width:78px;height:90px;background:linear-gradient(#6d2b20 0 25%,#f6d5a2 25% 42%,#4c1c19 42% 62%,#f6d5a2 62% 78%,#6d2b20 78%);border:2px solid var(--gold);clip-path:polygon(0 0,100% 35%,100% 100%,0 100%);transform:rotate(8deg);filter:drop-shadow(0 0 8px #f7c95c)}
+.slice.show{display:block;animation:slide .6s forwards}
+@keyframes slide{to{right:-38px;transform:rotate(12deg) translateY(8px)}}
+.signature{font-family:'Great Vibes',cursive;font-size:clamp(2.5rem,9vw,4rem);color:var(--gold);text-shadow:0 0 15px #f7c95c;margin-top:24px}
+</style>
+</head>
+<body>
+<section class="screen active" id="welcome">
+  <div class="modal">
+    <div class="glow">A little birthday surprise ✨</div>
+    <h1>Shetu</h1><h2>Happy Birthday! 🎂</h2>
+    <p class="small">A tiny world of wishes, made just for you.</p>
+    <button class="btn pink" onclick="showScreen('question1')">Open Your Surprise 💖</button>
+  </div>
+</section>
+<section class="screen" id="question1">
+ <div class="modal"><h2 class="glow">Do you really want to enter?</h2><p>There’s a little magic waiting inside… 🤭</p>
+ <button class="btn pink" onclick="showScreen('question2')">Yes, I do 💗</button><button class="btn" onclick="showScreen('welcome')">Not yet</button></div>
+</section>
+<section class="screen" id="question2">
+ <div class="modal"><h2 class="glow">Since you’re here…</h2><p>Then you have to read everything! ✨</p>
+ <button class="btn pink" onclick="showScreen('balloons')">Okay, let’s go! 💕</button></div>
+</section>
+<section class="screen" id="balloons">
+ <h1>Pop the balloons! 🎈</h1><p class="small">Tap each balloon to discover a birthday note.</p>
+ <div class="balloon-wrap">
+  <div class="balloon" onclick="popBalloon(this,0)">Happy<br>Birthday 💛</div>
+  <div class="balloon" onclick="popBalloon(this,1)">Happy<br>Birthday 💗</div>
+  <div class="balloon" onclick="popBalloon(this,2)">Happy<br>Birthday ✨</div>
+  <div class="balloon" onclick="popBalloon(this,3)">Happy<br>Birthday 💖</div>
+ </div>
+ <div class="note" id="note"></div>
+ <p id="balloonProgress" class="small">4 balloons left</p>
+ <button class="btn pink" id="toCake" style="display:none" onclick="showScreen('cakeStage')">Your birthday cake 🎂</button>
+</section>
+<section class="screen" id="cakeStage">
+ <h1>Make a wish, Shetu! 🎂</h1><p class="small" id="cakeHint">Tap the cake once to cut it!</p>
+ <div class="cake-area" id="cakeArea" onclick="cakeTap()">
+   <div class="candle"><div class="flame"></div></div>
+   <div class="cake"><div class="icing"></div></div>
+   <div class="cake-decoration">✨ Happy Birthday ✨</div>
+   <div class="slice" id="slice"></div>
+ </div>
+ <button class="btn" onclick="cakeTap()">Tap the cake 💛</button>
+ <div id="finalButton" style="display:none"><button class="btn pink" onclick="showScreen('final')">Read your wish 💌</button></div>
+</section>
+<section class="screen" id="final">
+ <div class="modal">
+  <div style="font-size:2.5rem">💖✨🎂✨💖</div>
+  <h1>Happy Birthday</h1><h2>Shetu 🤭</h2>
+  <p>May your life be filled with endless happiness and love.<br>
+  May every dream in your heart find its way to you.<br>
+  Keep shining bright and smiling every single day.<br>
+  You deserve all the beautiful things this world can offer.<br>
+  May this year bring you magical moments and sweet memories.<br>
+  Stay blessed, stay joyful, and always be amazing! 💗</p>
+  <div class="signature">With best wishes,<br>Sagor 🤭</div>
+  <div>🎈💝✨</div>
+ </div>
+</section>
+<script>
+const notes=[
+ "Happy Birthday, Shetu! 💛 May your day sparkle with joy and sweet surprises.",
+ "Wishing you smiles that never fade and happiness that never ends. 💗",
+ "May all your lovely dreams come true, one by one. Keep shining! ✨",
+ "You’re wonderful—may your birthday be as special and bright as you are! 💖"
+];
+let popped=0, cakeStep=0;
+function showScreen(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');window.scrollTo(0,0)}
+function popBalloon(el,index){
+ if(el.classList.contains('popped'))return;
+ el.classList.add('popped');popped++;
+ const note=document.getElementById('note');note.textContent=notes[index];note.classList.add('show');
+ document.getElementById('balloonProgress').textContent=(4-popped)+' balloon'+(4-popped===1?'':'s')+' left';
+ if(popped===4){document.getElementById('toCake').style.display='inline-block';document.getElementById('balloonProgress').textContent='All birthday notes discovered! ✨'}
+}
+function cakeTap(){
+ if(cakeStep===0){cakeStep=1;document.getElementById('cakeArea').classList.add('cake-cut');document.getElementById('cakeHint').textContent='Cake cut! Tap once more to take a slice 🍰';}
+ else if(cakeStep===1){cakeStep=2;document.getElementById('slice').classList.add('show');document.getElementById('cakeHint').textContent='A sweet piece just for you! 🍰';document.getElementById('finalButton').style.display='block';}
+}
+</script>
+</body>
+</html>
